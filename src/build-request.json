@@ -1,0 +1,18 @@
+{
+  "kind": "build_request",
+  "title": "Owner/admin stock availability management",
+  "priority": "normal",
+  "requirements": [],
+  "constraints": [
+    "Do not edit any files under frontend/src/components/ui (read-only Shadcn components).",
+    "Backend must remain a single Motoko actor in backend/main.mo; only add migration.mo if an upgrade requires state migration."
+  ],
+  "nonGoals": [
+    "Adding multi-owner roles beyond the existing admin/owner allowlist model.",
+    "Adding numeric inventory counts, warehouse locations, or purchase-order workflows (only in-stock/out-of-stock availability)."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

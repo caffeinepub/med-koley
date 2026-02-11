@@ -1,0 +1,20 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-11T17:21:42.638Z",
+  "summary": "BuildRequest lists no explicit requirements or acceptance criteria. The diff only modifies project_state.json, which does not implement any functional change for owner/admin stock availability management.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Updated project_state.json feature list/summary metadata (e.g., describing product stock inventory and listing multiple REQ-* features) without any corresponding requested requirements in the BuildRequest.",
+      "reason": "The BuildRequest explicitly states “Requirements: none” and “Acceptance Criteria: none”, so changing/adding tracked features and REQ mappings in project_state.json is not requested work.",
+      "evidence": [
+        "project_state.json"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "project_state.json"
+  ]
+}

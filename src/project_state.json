@@ -1,0 +1,141 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "Medical e-commerce app (“med koley”) for selling medicines and medical equipment, showcasing discounts/offers, enabling customers to browse products and place orders, with business admin views to manage orders and manage/update product stock inventory.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-customer-facing-product-catalog-for-medicines-and-medical-equipment-where-users-can-browse-and-view-product-details-including-name-category-medicine-equipment-description-price-discount-if-any-and-availability-in-stock-status",
+      "title": "Create a customer-facing product catalog for medicines and medical equipment where users can browse and view product details, including name, category (medicine/equipment), description, price, discount (if any), and availability/in-stock status.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-clear-offers-discounts-experience-for-customers-including-an-offers-view-that-lists-discounted-products-and-highlights-special-deals-in-the-catalog",
+      "title": "Implement a clear offers/discounts experience for customers, including an 'Offers' view that lists discounted products and highlights special deals in the catalog.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-customer-order-flow-add-to-cart-review-cart-and-place-an-order-with-customer-contact-and-delivery-details",
+      "title": "Implement a customer order flow: add-to-cart, review cart, and place an order with customer contact and delivery details.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-provide-a-business-owner-admin-order-management-view-where-the-business-can-see-all-customer-orders-and-their-details-and-update-the-order-status-e-g-new-confirmed-shipped-completed-cancelled",
+      "title": "Provide a business (owner/admin) order management view where the business can see all customer orders and their details, and update the order status (e.g., New, Confirmed, Shipped, Completed, Cancelled).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-basic-access-control-so-only-the-business-owner-can-access-the-admin-order-management-features-using-internet-identity-authentication-and-a-backend-owner-allowlist-of-principals",
+      "title": "Add basic access control so only the business owner can access the admin order management features, using Internet Identity authentication and a backend owner allowlist of principals.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-coherent-modern-visual-theme-for-a-medical-shop-app-colors-typography-spacing-and-components-and-apply-it-consistently-across-catalog-offers-cart-checkout-and-admin-orders-pages-avoid-blue-purple-as-primary-brand-colors",
+      "title": "Create a coherent, modern visual theme for a medical shop app (colors, typography, spacing, and components) and apply it consistently across catalog, offers, cart/checkout, and admin orders pages (avoid blue/purple as primary brand colors).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-and-render-generated-static-image-assets-logo-hero-category-icons-from-frontend-public-assets-generated-and-use-them-in-the-ui-e-g-app-header-and-landing-catalog",
+      "title": "Add and render generated static image assets (logo/hero/category icons) from frontend/public/assets/generated and use them in the UI (e.g., app header and landing/catalog).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-change-the-app-s-displayed-name-to-med-koley-english-casing-may-be-med-koley-across-all-user-facing-ui-text-including-header-branding-footer-copyright-and-hero-image-alt-text",
+      "title": "Change the app’s displayed name to “med koley” (English casing may be “Med Koley”) across all user-facing UI text, including header branding, footer copyright, and hero image alt text.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-html-document-title-to-use-the-new-app-name-med-koley",
+      "title": "Update the HTML document title to use the new app name “med koley”.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-admin-inventory-page-that-allows-an-authenticated-admin-to-view-the-list-of-products-and-update-each-product-s-in-stock-status-toggle-set-in-stock-out-of-stock",
+      "title": "Create an Admin Inventory page that allows an authenticated admin to view the list of products and update each product’s in-stock status (toggle/set In Stock / Out of Stock).",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-navigation-access-to-the-new-admin-inventory-page-for-admins-in-the-main-header-navigation",
+      "title": "Add navigation access to the new Admin Inventory page for admins in the main header navigation.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Product catalog for medicines and medical equipment (browse/view products)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Discounts and special offers displayed clearly to customers",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Customer ordering/checkout flow to place orders",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Order management: business can view received customer orders",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Admin inventory management: manage products and update/track stock levels",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Add backend support for admin stock management by implementing an admin-only method to update a product’s in-stock status by productId.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "status": "pending"
+    }
+  ],
+  "projectName": "med koley",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
